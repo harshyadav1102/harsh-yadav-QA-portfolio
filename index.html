@@ -4,106 +4,151 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Harsh Yadav | QA Manual Test Engineer</title>
+
   <style>
+    * { box-sizing: border-box; }
+
     body {
-      font-family: Arial, Helvetica, sans-serif;
       margin: 0;
-      background: #f5f7fa;
-      color: #222;
-      line-height: 1.6;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: #e5e7eb;
+      background: linear-gradient(
+          rgba(2,6,23,0.85),
+          rgba(2,6,23,0.9)
+        ),
+        url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      line-height: 1.7;
     }
+
     header {
-      background: #0f172a;
-      color: #fff;
-      padding: 40px 20px;
       text-align: center;
+      padding: 70px 20px;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(6px);
+      transition: all 0.4s ease;
     }
-    header h1 { margin: 0; font-size: 34px; }
-    header p { margin: 8px 0; font-size: 16px; }
+
+    header:hover {
+      box-shadow: 0 0 40px rgba(56,189,248,0.6);
+      transform: scale(1.01);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      letter-spacing: 2px;
+      color: #38bdf8;
+      text-shadow: 0 0 15px rgba(56,189,248,0.6);
+    }
+
+    header p {
+      margin: 10px 0;
+      font-size: 17px;
+      color: #e5e7eb;
+    }
+
     section {
-      max-width: 1100px;
-      margin: 40px auto;
+      max-width: 1150px;
+      margin: 60px auto;
       padding: 0 20px;
     }
+
     h2 {
-      color: #0f172a;
-      border-bottom: 2px solid #e5e7eb;
-      padding-bottom: 6px;
+      color: #38bdf8;
+      border-left: 5px solid #38bdf8;
+      padding-left: 12px;
+      margin-bottom: 25px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
     }
+
     .card {
-      background: #fff;
-      padding: 20px;
-      margin-top: 20px;
-      border-radius: 8px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+      background: rgba(15, 23, 42, 0.75);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+      margin-bottom: 25px;
+      transition: all 0.3s ease;
     }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 60px rgba(56,189,248,0.35);
+    }
+
     ul { padding-left: 20px; }
+
+    ul li strong { color: #38bdf8; }
+
     .skills span {
       display: inline-block;
-      background: #e0e7ff;
-      color: #1e3a8a;
-      padding: 6px 12px;
-      margin: 6px;
-      border-radius: 20px;
-      font-size: 13px;
-    }
-    footer {
-      background: #0f172a;
+      background: linear-gradient(135deg, #0ea5e9, #1e3a8a);
       color: #fff;
-      text-align: center;
-      padding: 20px;
-      margin-top: 50px;
-      font-size: 14px;
+      padding: 7px 14px;
+      margin: 6px;
+      border-radius: 25px;
+      font-size: 13px;
+      box-shadow: 0 0 12px rgba(14,165,233,0.6);
+      transition: transform 0.3s ease;
     }
-    a { color: #2563eb; text-decoration: none; }
+
+    .skills span:hover {
+      transform: scale(1.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      background: rgba(15, 23, 42, 0.8);
+      font-size: 14px;
+      transition: all 0.4s ease;
+    }
+
+    footer:hover {
+      box-shadow: 0 0 40px rgba(56,189,248,0.6);
+      transform: scale(1.01);
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
   </style>
 </head>
 <body>
 
 <header>
   <h1>Harsh Yadav</h1>
-  <p>QA Manual / Functional Test Engineer (4+ Years Experience)</p>
-  <p>📞 9311021998 | ✉️ harshyadavhy810@gmail.com</p>
-  <p><a href="https://linkedin.com/in/harsh-yadav-1b57a5211" target="_blank" style="color:#93c5fd;">LinkedIn Profile</a></p>
+  <p><strong>QA Manual & Functional Test Engineer</strong> | 4+ Years Experience</p>
+  <p>📞 <strong>9311021998</strong> | ✉️ <strong>harshyadavhy810@gmail.com</strong></p>
+  <p><a href="https://linkedin.com/in/harsh-yadav-1b57a5211" target="_blank">View LinkedIn Profile</a></p>
 </header>
 
 <section>
-  <h2>Profile Summary</h2>
+  <h2>Professional Summary</h2>
   <div class="card">
     <ul>
-      <li>Dedicated Manual Test Engineer with 4+ years of experience in QA processes and software life cycle testing.</li>
-      <li>Hands-on experience in functional, regression, integration, smoke & sanity, UI/UX, security, and API testing.</li>
-      <li>Extensive experience testing web-based and mobile applications (Android & iOS).</li>
-      <li>Strong understanding of SDLC, STLC, and Defect Life Cycle with Agile collaboration.</li>
-      <li>Detail-oriented tester known for ownership, accuracy, and cross-functional coordination.</li>
+      <li><strong>Dedicated Manual Test Engineer</strong> with <strong>4+ years</strong> of hands-on experience across web and mobile platforms.</li>
+      <li>Expertise in <strong>Functional, Regression, Integration, Smoke & Sanity, UI/UX, API, and Security Testing</strong>.</li>
+      <li>Strong command over <strong>SDLC, STLC, and Defect Life Cycle</strong> ensuring high-quality software delivery.</li>
+      <li>Well-versed in <strong>Postman, Jira, SQL (Basics)</strong> and cross-browser testing using <strong>BrowserStack</strong>.</li>
+      <li>Known for <strong>attention to detail, ownership</strong>, and smooth collaboration in <strong>Agile teams</strong>.</li>
     </ul>
   </div>
 </section>
 
 <section>
-  <h2>Skills</h2>
+  <h2>Skills & Expertise</h2>
   <div class="card skills">
-    <h3>Testing Methodologies</h3>
-    <span>SDLC</span><span>STLC</span><span>Defect Life Cycle</span><span>Functional Testing</span>
-    <span>Regression Testing</span><span>Integration Testing</span><span>Smoke & Sanity</span>
-    <span>UI/UX Testing</span><span>API Testing</span><span>Security Testing</span>
-    <span>Performance Testing</span><span>UAT</span>
-
-    <h3 style="margin-top:20px;">Tools & Technologies</h3>
-    <span>Postman</span><span>Jira</span><span>SQL (Basics)</span><span>Browser Stack</span>
-    <span>Android & iOS Simulators</span>
-
-    <h3 style="margin-top:20px;">Platforms</h3>
-    <span>Web Applications</span><span>Mobile Applications</span>
-    <span>E-commerce</span><span>Healthcare</span><span>Government Portals</span>
-  </div>
-</section>
-
-<section>
-  <h2>Professional Experience</h2>
-  <div class="card">
-    <p><strong>Manual Test Engineer / Software Test Engineer</strong></p>
-    <p>Freelancer & Full-Time Roles (2021 – Present)</p>
+    <span>SDLC</span><span>STLC</span><span>Functional Testing</span><span>Regression</span>
+    <span>Integration Testing</span><span>Smoke & Sanity</span><span>UI / UX</span>
+    <span>API Testing</span><span>Security Testing</span><span>Performance</span>
+    <span>Postman</span><span>Jira</span><span>SQL (Basics)</span>
+    <span>BrowserStack</span><span>Android & iOS</span>
   </div>
 </section>
 
@@ -111,70 +156,21 @@
   <h2>Key Projects</h2>
 
   <div class="card">
-    <h3>SurvivorNet – AI Health Assistance Platform (Unify Tech)</h3>
-    <p><strong>Duration:</strong> 2025–2026 | <strong>Role:</strong> Manual Test Engineer</p>
+    <h3><strong>SurvivorNet</strong> – AI Health Assistance Platform</h3>
+    <p><strong>Role:</strong> Manual Test Engineer | <strong>Company:</strong> Unify Tech</p>
     <ul>
-      <li>Tested AI-powered health chatbot (MHQ) for accuracy, relevance, and response mapping.</li>
-      <li>Performed end-to-end functional, UI/UX, and API testing.</li>
-      <li>Validated integration between frontend, AI engine, and backend medical services.</li>
+      <li>Tested <strong>AI-powered health chatbot</strong> ensuring response accuracy and relevance.</li>
+      <li>Performed <strong>end-to-end functional, UI/UX, and API testing</strong>.</li>
+      <li>Validated integration between <strong>frontend, AI engine, and backend services</strong>.</li>
     </ul>
   </div>
 
   <div class="card">
-    <h3>Hedlum – Non-Alcoholic Beer E-commerce Platform (Unify Tech)</h3>
+    <h3><strong>mSecure</strong> – Password Manager & Digital Wallet</h3>
     <ul>
-      <li>Tested product listing, cart, checkout, payment gateway, and order workflows.</li>
-      <li>Performed cross-browser and device compatibility testing.</li>
-      <li>Validated APIs for products, orders, and user accounts using Postman.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h3>mSecure – Password Manager & Digital Wallet (Unify Tech)</h3>
-    <ul>
-      <li>Tested secure data storage using AES-256 encryption.</li>
-      <li>Validated multi-device sync across iOS, Android, Windows, and Mac.</li>
-      <li>Performed security, API, and negative testing scenarios.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h3>Food Me – Restaurant Management System (Webority Technologies)</h3>
-    <ul>
-      <li>Tested POS integration, ordering workflows, and payment processing.</li>
-      <li>Performed API, regression, and end-to-end testing.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h3>LMS & SMS – School Management Systems (Webority Technologies)</h3>
-    <ul>
-      <li>Validated student enrollment, attendance, grading, and reporting modules.</li>
-      <li>Conducted API testing for students, teachers, and admin workflows.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h3>BRRF & Sansad Cafeteria – Government Applications</h3>
-    <ul>
-      <li>Tested U.S. government retail verification surveys (BRRF).</li>
-      <li>Tested Indian government food ordering mobile application.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h3>Fixigo – Auto Services Platform</h3>
-    <ul>
-      <li>Performed functional, regression, integration testing for SOA-based system.</li>
-      <li>Tested vendor management, invoices, payments, and user mobile apps.</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h3>E-commerce & Multivendor Platforms (Techshree International)</h3>
-    <ul>
-      <li>Tested POS, store management, prescription uploads, and multivendor systems.</li>
-      <li>Validated web & mobile workflows across Android and iOS.</li>
+      <li>Validated <strong>AES-256 encrypted</strong> secure data storage.</li>
+      <li>Tested <strong>multi-device sync</strong> across iOS, Android, Windows, and Mac.</li>
+      <li>Executed <strong>security and negative test scenarios</strong>.</li>
     </ul>
   </div>
 </section>
@@ -183,16 +179,16 @@
   <h2>Education</h2>
   <div class="card">
     <ul>
-      <li><strong>Bachelor of Computer Applications (BCA)</strong> – Swami Vivekananda Subharti University (2021)</li>
+      <li><strong>BCA</strong> – Swami Vivekananda Subharti University (2021)</li>
       <li><strong>Senior Secondary (12th)</strong> – NIOS / Himalayan University (2018)</li>
-      <li><strong>Diploma in Mechanical (Automobiles)</strong> – Himalayan University (2018)</li>
+      <li><strong>Diploma (Mechanical – Automobiles)</strong> – Himalayan University (2018)</li>
       <li><strong>High School (10th)</strong> – Dehradun Public School, Ghaziabad (2014)</li>
     </ul>
   </div>
 </section>
 
 <footer>
-  <p>© 2026 Harsh Yadav | QA Manual Test Engineer Portfolio</p>
+  <p>© 2026 <strong>Harsh Yadav</strong> | QA Manual Test Engineer Portfolio</p>
 </footer>
 
 </body>
